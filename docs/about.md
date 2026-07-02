@@ -54,5 +54,30 @@ Deliberately Out of Scope for the Pilot
 •	Full FHIR-standard schema compliance.
 •	Offline buffering for extended connectivity loss.
 •	Any payment- or insurance-triggering logic.
+
+Dashboard Design Guidelines: Avoiding "Vibe-Coded" UI
+To ensure the pilot dashboard is a professional, reliable, and functional clinical tool rather than a generic or trendy AI-generated mock-up, the frontend interface deliberately rejects the common anti-patterns of "vibe-coded" UI (as analyzed in "7 Signs a UI Has Been Vibe Coded"):
+
+1. Restrained Clinical Color Palette (No Over-Saturated Neons)
+Avoid competing neon palettes that disrupt visual hierarchy. The BioBridge dashboard uses a professional, clean medical theme—slate/gray backgrounds for neutral structure, a calming medical teal (#0d9488) as the primary brand/selected state accent, and warm rose/amber colors exclusively for alerting states.
+
+2. Depth via Surface Elevation (No Purely Decorative Glows)
+Avoid meaningless glowing light blooms, radial dark-mode gradients, or simulated glow text. The interface builds structure and depth using clean flat panels, precise border lines, and clear typography, responding only to user interaction or state changes.
+
+3. Semantic Iconography (No Emojis as UI Controls)
+Emojis are excluded from navigation, list items, and status indicators. The dashboard utilizes light, consistent vector SVG icons (e.g., standard heart outline, test tube, alert triangle) sized and colored to fit the clinical workflow.
+
+4. Context-Driven Design (No Default Purple Gradients)
+Rather than copying the ubiquitous purple-to-indigo trend, the styling choices stem directly from the healthcare utility context—favoring stable solid backgrounds and simple, high-contrast text.
+
+5. Content Grouping via Spacing (No Nested Cards Chaos)
+Avoid nesting containers three or four levels deep. Visual grouping is achieved using generous margins, alignment grids, and clear headers, keeping borders minimal and content clean.
+
+6. Strict Color Budgeting (No Multi-Colored Side Accents)
+Instead of cycling through arbitrary rainbow accent stripes on cards, side bars and focus indicators are locked to the dominant brand color (teal) to signify the selected/focused item, avoiding visual noise.
+
+7. Fully Labeled, Actionable Status Indicators (No Vague Status Dots)
+Status indicators (like the hardware bridge status or the patient risk assessment) never rely on color alone. Every indicator is accompanied by a plain-text label (e.g., "Online (100% Uptime)", "Critical Low", "Negotiating Link") so the health worker understands exactly what state the data represents.
+
 4. Summary
 BioBridge-Middleware, in its full form, is a reasonable and technically achievable piece of infrastructure — the architecture is standard and the required skills are largely already in hand, with embedded firmware being the one genuine gap. The larger risk is not technical feasibility but scope: building a general-purpose "universal translator" before there is a proven, specific need for one. The recommended path is to start narrow — one sensor, one real use case, one small pilot through Smartcare Africa Foundation — and let a working result determine whether the fuller middleware is worth building out.
