@@ -34,13 +34,13 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-7 flex flex-col gap-4">
             <p>
-              BioBridge was conceptualized and engineered by **a Biomedical Engineering student at Muhimbili University of Health and Allied Sciences (MUHAS)**. 
+              BioBridge was conceptualized and engineered by <strong>a Biomedical Engineering student at Muhimbili University of Health and Allied Sciences (MUHAS)</strong>. 
             </p>
             <p>
               The project addresses a critical gap in regional healthcare tech: the extreme difficulty of connecting standard patient monitors to software. In many Tanzanian clinics, vital monitoring devices are locked behind proprietary formats, and custom driver development is too expensive or complex.
             </p>
             <p>
-              By partnering with **Smartcare Africa Foundation**, the middleware was given a concrete test case: enabling community healthcare workers in the Kagera Region to collect vital stats on portable patient sensors and instantly feed them to cloud databases, allowing remote clinicians to review patient health in real-time.
+              By partnering with <strong>Smartcare Africa Foundation</strong>, the middleware was given a concrete test case: enabling community healthcare workers in the Kagera Region to collect vital stats on portable patient sensors and instantly feed them to cloud databases, allowing remote clinicians to review patient health in real-time.
             </p>
           </div>
           <div className="md:col-span-5 border border-slate-200 rounded-sm overflow-hidden bg-slate-50 shadow-sm">

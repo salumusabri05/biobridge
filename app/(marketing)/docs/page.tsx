@@ -151,7 +151,7 @@ export default function DocsPage() {
             <div className="flex flex-col gap-6 animate-fadeIn">
               <h2 className="text-xl font-bold text-slate-900">01. Getting Started</h2>
               <p className="text-sm text-slate-650 leading-relaxed">
-                BioBridge consists of two primary code components: the **Microcontroller Client Driver** (which runs on the physical patient monitoring nodes) and the **Edge Gateway Daemon** (which runs locally in rural clinics to capture streams).
+                BioBridge consists of two primary code components: the <strong>Microcontroller Client Driver</strong> (which runs on the physical patient monitoring nodes) and the <strong>Edge Gateway Daemon</strong> (which runs locally in rural clinics to capture streams).
               </p>
               
               <div className="border border-slate-200 rounded-sm p-5 bg-slate-50 flex flex-col gap-3">
@@ -185,7 +185,7 @@ export default function DocsPage() {
             <div className="flex flex-col gap-6 animate-fadeIn">
               <h2 className="text-xl font-bold text-slate-900">02. Hardware Pinout</h2>
               <p className="text-sm text-slate-650 leading-relaxed">
-                Wiring the biomedical pulse oximeter is simple. The MAX30102 uses an **I2C Serial Bus** requiring only four wires connected directly to the ESP32. Click on the pins below to see details.
+                Wiring the biomedical pulse oximeter is simple. The MAX30102 uses an <strong>I2C Serial Bus</strong> requiring only four wires connected directly to the ESP32. Click on the pins below to see details.
               </p>
 
               {/* Pinout Visual Canvas */}

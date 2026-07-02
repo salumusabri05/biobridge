@@ -36,10 +36,10 @@ export default function CaseStudyPage() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-7 flex flex-col gap-4">
             <p>
-              In collaboration with the **Smartcare Africa Foundation**, the BioBridge protocol is being evaluated in a pilot program located in the **Kagera Region of northwestern Tanzania**.
+              In collaboration with the <strong>Smartcare Africa Foundation</strong>, the BioBridge protocol is being evaluated in a pilot program located in the <strong>Kagera Region of northwestern Tanzania</strong>.
             </p>
             <p>
-              Community health workers visiting patients in rural clinics are equipped with low-cost, handheld vital signs boxes. These boxes contain a **MAX30102 pulse oximeter + heart rate sensor** linked to an **ESP32 microcontroller**. 
+              Community health workers visiting patients in rural clinics are equipped with low-cost, handheld vital signs boxes. These boxes contain a <strong>MAX30102 pulse oximeter + heart rate sensor</strong> linked to an <strong>ESP32 microcontroller</strong>. 
             </p>
             <p>
               When the worker clips the sensor onto a patient's finger, the ESP32 filters the signal, calculates heart rate and oxygen saturation (SpO2), and transmits clean JSON objects over local Wi-Fi hotspots to a local edge-gateway running BioBridge.
